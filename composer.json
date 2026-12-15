@@ -54,8 +54,7 @@
         "azine/email-bundle": "^5.0.1",
         "doctrine/doctrine-bundle": "^2.15",
         "friendsofphp/php-cs-fixer": "^3.90",
-        "phpunit/phpunit": "^12.5",
-        "symfony/phpunit-bridge": "^7.4"
+        "phpunit/phpunit": "^12.5"
     },
     "suggest": {
         "azine/email-bundle": "Use the application's branded Azine Email Bundle templates for confirmation messages."
