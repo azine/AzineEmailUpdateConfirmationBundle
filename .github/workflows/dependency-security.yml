@@ -2,7 +2,7 @@ name: Dependency security
 
 on:
   schedule:
-    - cron: '7 6 * * *'
+    - cron: '7 14,22 * * *'
       timezone: Europe/Zurich
   workflow_dispatch:
 
